@@ -1,12 +1,12 @@
 %define		pkgname	pcre
 Summary:	PCRE wrapping library that offers type-safe preg_* replacements
 Name:		php-composer-%{pkgname}
-Version:	3.3.2
+Version:	3.4.0
 Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	https://github.com/composer/pcre/archive/%{version}/%{pkgname}-%{version}.tar.gz
-# Source0-md5:	413f0ddadd7d820d2e097e0d8bcf114d
+# Source0-md5:	f883d78abc81c11abbfad9004768c0c5
 URL:		https://github.com/composer/pcre
 Requires:	php(core) >= 7.4
 Requires:	php(pcre)
